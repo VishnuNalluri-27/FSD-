@@ -1,0 +1,87 @@
+export const dummyUsers = [
+    { id: 1, name: 'Admin User', email: 'admin@constitutionconnect.in', role: 'admin', avatar: null, streak: 12, points: 2450, joinedDate: '2024-01-15' },
+    { id: 2, name: 'Prof. Sharma', email: 'educator@constitutionconnect.in', role: 'educator', avatar: null, streak: 30, points: 5200, joinedDate: '2024-02-01' },
+    { id: 3, name: 'Ravi Kumar', email: 'citizen@constitutionconnect.in', role: 'citizen', avatar: null, streak: 7, points: 890, joinedDate: '2024-06-10' },
+    { id: 4, name: 'Adv. Priya Nair', email: 'legal@constitutionconnect.in', role: 'legal', avatar: null, streak: 15, points: 3100, joinedDate: '2024-03-20' },
+    { id: 5, name: 'Anita Desai', email: 'anita@example.com', role: 'citizen', avatar: null, streak: 3, points: 320, joinedDate: '2024-08-05' },
+    { id: 6, name: 'Vikram Singh', email: 'vikram@example.com', role: 'citizen', avatar: null, streak: 21, points: 1750, joinedDate: '2024-04-12' },
+    { id: 7, name: 'Dr. Meena Iyer', email: 'meena@example.com', role: 'educator', avatar: null, streak: 45, points: 6800, joinedDate: '2024-01-20' },
+    { id: 8, name: 'Adv. Rajesh Gupta', email: 'rajesh@example.com', role: 'legal', avatar: null, streak: 10, points: 2100, joinedDate: '2024-05-18' },
+];
+
+export const leaderboardData = [
+    { rank: 1, name: 'Dr. Meena Iyer', points: 6800, streak: 45, quizzes: 92, badge: '🏆' },
+    { rank: 2, name: 'Prof. Sharma', points: 5200, streak: 30, quizzes: 78, badge: '🥈' },
+    { rank: 3, name: 'Adv. Priya Nair', points: 3100, streak: 15, quizzes: 55, badge: '🥉' },
+    { rank: 4, name: 'Admin User', points: 2450, streak: 12, quizzes: 42, badge: '⭐' },
+    { rank: 5, name: 'Adv. Rajesh Gupta', points: 2100, streak: 10, quizzes: 38, badge: '⭐' },
+    { rank: 6, name: 'Vikram Singh', points: 1750, streak: 21, quizzes: 30, badge: '🔥' },
+    { rank: 7, name: 'Ravi Kumar', points: 890, streak: 7, quizzes: 15, badge: '🌟' },
+    { rank: 8, name: 'Anita Desai', points: 320, streak: 3, quizzes: 5, badge: '🌱' },
+];
+
+export const discussions = [
+    {
+        id: 1,
+        title: 'Understanding Article 370 Abrogation',
+        author: 'Vikram Singh',
+        role: 'citizen',
+        date: '2024-11-15',
+        replies: 24,
+        likes: 56,
+        category: 'Constitutional Amendments',
+        preview: 'Can someone explain the legal implications of the abrogation of Article 370 and its impact on the state of Jammu & Kashmir?',
+    },
+    {
+        id: 2,
+        title: 'Right to Privacy as a Fundamental Right',
+        author: 'Adv. Priya Nair',
+        role: 'legal',
+        date: '2024-11-10',
+        replies: 18,
+        likes: 43,
+        category: 'Fundamental Rights',
+        preview: 'The Supreme Court\'s landmark judgment in Puttaswamy v. Union of India declared Right to Privacy as a fundamental right under Article 21.',
+    },
+    {
+        id: 3,
+        title: 'CAA and its Constitutional Validity',
+        author: 'Prof. Sharma',
+        role: 'educator',
+        date: '2024-11-08',
+        replies: 31,
+        likes: 67,
+        category: 'Current Affairs',
+        preview: 'Let\'s discuss the Citizenship Amendment Act 2019 and its challenges in the Supreme Court regarding Articles 14 and 15.',
+    },
+    {
+        id: 4,
+        title: 'Importance of Panchayati Raj System',
+        author: 'Dr. Meena Iyer',
+        role: 'educator',
+        date: '2024-11-05',
+        replies: 12,
+        likes: 28,
+        category: 'Governance',
+        preview: 'How effective has the 73rd Amendment been in empowering local self-governance? Share your observations.',
+    },
+    {
+        id: 5,
+        title: 'Reservation Policy: For and Against',
+        author: 'Ravi Kumar',
+        role: 'citizen',
+        date: '2024-11-01',
+        replies: 45,
+        likes: 89,
+        category: 'Social Justice',
+        preview: 'A balanced discussion on the reservation system in India, the 103rd Amendment for EWS, and its constitutional basis.',
+    },
+];
+
+export const notifications = [
+    { id: 1, type: 'article', title: 'Article of the Day: Article 19 — Right to Freedom', time: '2 hours ago', read: false },
+    { id: 2, type: 'quiz', title: 'New Quiz Available: Directive Principles', time: '5 hours ago', read: false },
+    { id: 3, type: 'discussion', title: 'Prof. Sharma replied to your discussion', time: '1 day ago', read: true },
+    { id: 4, type: 'achievement', title: '🔥 7-day learning streak! Keep it up!', time: '1 day ago', read: true },
+    { id: 5, type: 'update', title: 'New amendment analysis added: 105th Amendment', time: '2 days ago', read: false },
+];

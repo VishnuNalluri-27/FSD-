@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: linear-gradient(160deg, #FF993320 0%, #FF993340 15%, #FFFFFF 35%, #FFFFFF 65%, #13880840 85%, #13880820 100%);
+    background-attachment: fixed;
+    color: #1a1a2e;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Outfit', system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #FF9933, #138808);
+    border-radius: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #e68a2e, #117a07);
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/50 rounded-2xl shadow-card;
+  }
+
+  .gradient-saffron {
+    @apply bg-gradient-to-r from-saffron-400 to-saffron-600;
+  }
+
+  .gradient-green {
+    @apply bg-gradient-to-r from-tricolor-green-400 to-tricolor-green-600;
+  }
+
+  .gradient-tricolor {
+    background: linear-gradient(135deg, #FF9933 0%, #FFFFFF 50%, #138808 100%);
+  }
+
+  .gradient-navy {
+    @apply bg-gradient-to-r from-navy-500 to-navy-700;
+  }
+
+  .text-gradient-tricolor {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #FF9933 0%, #000080 50%, #138808 100%);
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 rounded-xl font-semibold text-white shadow-lg transition-all duration-300 ease-out hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0;
+    background: linear-gradient(135deg, #FF9933 0%, #e68a2e 100%);
+  }
+
+  .btn-primary:hover {
+    background: linear-gradient(135deg, #e68a2e 0%, #cc7a29 100%);
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 rounded-xl font-semibold text-white shadow-lg transition-all duration-300 ease-out hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0;
+    background: linear-gradient(135deg, #138808 0%, #117a07 100%);
+  }
+
+  .btn-outline {
+    @apply px-6 py-3 rounded-xl font-semibold border-2 border-saffron-500 text-saffron-600 transition-all duration-300 ease-out hover:bg-saffron-50 hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-saffron-400 focus:border-transparent transition-all duration-300 placeholder:text-gray-400;
+  }
+
+  .sidebar-link {
+    @apply flex items-center gap-3 px-4 py-3 rounded-xl text-gray-700 transition-all duration-200;
+  }
+
+  .sidebar-link:hover {
+    background: linear-gradient(135deg, #FF993325 0%, #13880825 100%);
+    color: #e68a2e;
+  }
+
+  .sidebar-link.active {
+    @apply text-white font-semibold shadow-lg;
+    background: linear-gradient(135deg, #FF9933 0%, #e68a2e 40%, #138808 100%);
+  }
+
+  .stat-card {
+    @apply glass-card p-6 hover:shadow-card-hover transition-all duration-300 hover:-translate-y-1;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .badge-saffron {
+    @apply badge bg-saffron-100 text-saffron-700;
+  }
+
+  .badge-green {
+    @apply badge bg-tricolor-green-100 text-tricolor-green-700;
+  }
+
+  .badge-navy {
+    @apply badge bg-navy-100 text-navy-600;
+  }
+}
+
+@layer utilities {
+  .animate-in {
+    animation: slideUp 0.5s ease-out forwards;
+  }
+}
